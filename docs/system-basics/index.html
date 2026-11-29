@@ -19,13 +19,13 @@
 
 <main class="wrap">
   <h1 class="app-title"><img src="img/icon.png" alt="" width="128" height="128">System Basics Plus</h1>
-  <p class="lede">A small, quiet system monitor for the Mac. Nothing fancy. Live readings for CPU, GPU, memory, network, temperature and power, in a window with seven layouts to choose from, in the menu bar and on the Dock icon. Nothing else: no accounts, no ads, and nothing leaves your Mac. There are far more comprehensive apps available for tracking system stats. I wanted a simpler version so I made my own.</p>
+  <p class="lede">A small, quiet system monitor for the Mac. Nothing fancy. Live readings for CPU, GPU, memory, network, temperature and power, in a window you arrange your own way, starting from eight ready-made Layouts, in the menu bar and on the Dock icon. Nothing else: no accounts, no ads, and nothing leaves your Mac. There are far more comprehensive apps available for tracking system stats. I wanted a simpler version so I made my own.</p>
 
   <figure>
     <img src="img/window.png?v=3" alt="The System Basics Plus window in the Cards layout: a graph card each for CPU, GPU, memory, network, and power and heat, the top processes, disk space, and a small trace for every core">
     <figcaption>Cards, the layout the app opens with: a graph for everything at once.</figcaption>
   </figure>
-  <p class="dim">New in 0.3.1: Bento opens with a new arrangement, with history graphs for CPU, Memory and GPU and a small graph per core; your own arrangement and styles are kept. New in 0.3.0: a Battery reading on Macs with a battery; memory pressure, with a meter, now decides when Memory is flagged; swap in use; disk read and write rates; process lists open sorted by memory. New in 0.2.2: quit a process from any process list, and a note in This Mac when a macOS update is waiting. New in 0.2.1: Cards is back as the layout the app opens with; Bento's tiles can be resized, moved and restyled; temperatures in °C or °F; and ⌘1 to ⌘7 switch layouts.</p>
+  <p class="dim">New in 0.4.0: Layouts you can edit and save. Add, remove, resize and restyle tiles in any Layout, pick a color and background per tile, make your own with New Layout, and go back with Undo or Revert to Original. A new Compact Layout of one-line bars; a click on the menu bar item now opens a panel showing a Layout of your choice; an Appearance setting (System, Light or Dark); and Per-core is now called Cores. New in 0.3.1: Bento opens with a new arrangement, with history graphs for CPU, Memory and GPU and a small graph per core; your own arrangement and styles are kept. New in 0.3.0: a Battery reading on Macs with a battery; memory pressure, with a meter, now decides when Memory is flagged; swap in use; disk read and write rates; process lists open sorted by memory. New in 0.2.2: quit a process from any process list, and a note in This Mac when a macOS update is waiting. New in 0.2.1: Cards is back as the layout the app opens with; Bento's tiles can be resized, moved and restyled; temperatures in °C or °F; and ⌘1 to ⌘7 switch layouts.</p>
 
   <h2 id="install">Install</h2>
   <p>Requires macOS 15 (Sequoia) or later.</p>
@@ -47,15 +47,16 @@ brew upgrade --cask system-basics</code></pre>
 
   <h3>The window</h3>
   <ul class="features">
-    <li><strong>Seven layouts</strong>: the same readings drawn seven ways. Pick one in Settings ▸ General or View ▸ Layout, or press ⌘1 to ⌘7; switching is instant and keeps the history.</li>
-    <li><strong>Your choice of metrics</strong>: CPU, Per-core, GPU, Memory, Network, Thermal, Power, Battery, Disk and Top Processes. Switch any of them off in Settings ▸ Metrics and it leaves every layout, the menu bar and the Dock, and stops being measured.</li>
+    <li><strong>Eight Layouts to start from</strong>: the same readings drawn eight ways. Pick one in Settings ▸ General or the Layout menu, or press ⌘1 to ⌘8; switching is instant and keeps the history.</li>
+    <li><strong>Make it yours</strong>: choose Layout ▸ Edit Layout to add, remove, move and resize tiles and pick a style and color for each. Changes are saved as you make them; Undo takes one back, and Revert to Original restores a ready-made Layout. New Layout starts a Layout of your own, and Save Layout As keeps a copy.</li>
+    <li><strong>Your choice of metrics</strong>: CPU, Cores, GPU, Memory, Network, Thermal, Power, Battery, Disk and Top Processes. Switch any of them off in Settings ▸ Metrics and it leaves every layout, the menu bar and the Dock, and stops being measured.</li>
     <li><strong>Fits any size</strong>: every layout reflows from a narrow strip to a full screen and uses the height it is given.</li>
     <li><strong>This Mac</strong>: the model, chip, memory, macOS version and thermal level in the title bar; click it for uptime, startup disk, displays, battery charge and health, and whether a macOS update is waiting. Choose the facts in Settings ▸ System Info.</li>
-    <li><strong>Per-core</strong>: every core, grouped by core type, using the names your chip reports.</li>
+    <li><strong>Cores</strong>: every core, grouped by core type, using the names your chip reports.</li>
     <li><strong>Top Processes</strong>: your 20 busiest processes by CPU or memory, including the work of short-lived helper processes such as compilers. Point at a row and click its ✕ to quit that process; the app asks first.</li>
   </ul>
 
-  <h3>The layouts</h3>
+  <h3>The Layouts</h3>
   <div class="shots layouts">
     <figure>
       <img src="img/layout-hero.png" alt="Hero &amp; Satellites: a large CPU graph with per-core traces, and tiles for GPU, memory, network, power and disk beside it">
@@ -82,11 +83,11 @@ brew upgrade --cask system-basics</code></pre>
       <figcaption><strong>Source List</strong>: every metric with its live value in a sidebar, and one shown in depth beside it.</figcaption>
     </figure>
     <figure class="settings">
-      <img src="img/settings-layout.png?v=2" alt="Settings, General tab: seven preview cards, one per layout">
-      <figcaption>Settings ▸ General: pick a layout from its preview.</figcaption>
+      <img src="img/settings-layout.png?v=2" alt="Settings, General tab: a preview card per Layout">
+      <figcaption>Settings ▸ General: pick a Layout from its preview.</figcaption>
     </figure>
   </div>
-  <p class="dim">In Hero &amp; Satellites, each tile can also show its metric as text, a graph, a bar or a ring: use the ··· button on the tile.</p>
+  <p class="dim">The eighth, <strong>Compact</strong>, shows each metric as a one-line bar and is what the menu bar panel opens with. Most tiles offer several styles (text, a graph, a bar, a ring, a dial): use the ··· button on the tile. The pictures here are from 0.3.1; Per-core is now titled Cores.</p>
 
   <h3>The menu bar</h3>
   <figure class="bar">
@@ -95,10 +96,12 @@ brew upgrade --cask system-basics</code></pre>
   </figure>
   <ul class="features">
     <li><strong>One menu bar item, your readouts</strong>: choose any of CPU, GPU, Memory, Network and Temperature, in the order you like.</li>
-    <li><strong>A style per readout</strong>: text, history graph, bar, per-core bars (CPU), ring (memory), or up/down rates and graph (network).</li>
+    <li><strong>A style per readout</strong>: text, history graph, bar, core bars (CPU), ring (memory), or up/down rates and graph (network).</li>
     <li><strong>Tinted or monochrome</strong>: tinted uses a color per metric; monochrome matches the menu bar's own icons on any wallpaper.</li>
     <li><strong>Turns red past a limit</strong>: CPU or GPU above 90%, memory above 85%, temperature above 85 °C.</li>
-    <li><strong>Click for the menu</strong>: choose which readouts show, open the window, set the refresh rate or open Settings.</li>
+    <li><strong>Click for a panel</strong>: a small panel opens under the item showing a Layout of your choice (Compact to begin with), so a glance is answered without opening the window.</li>
+    <li><strong>Right-click for the menu</strong>: choose which readouts show, open the window, set the refresh rate or open Settings. Settings ▸ Menu Bar can make a click open the menu instead.</li>
+    <li><strong>No readouts, no clutter</strong>: with every readout unchecked the item is a small pulse-line icon.</li>
   </ul>
 
   <div class="shots">
@@ -116,7 +119,7 @@ brew upgrade --cask system-basics</code></pre>
   <ul class="features">
     <li>Measures only what is on screen, slows down when the window is hidden, and pauses when nothing is showing.</li>
     <li>Refresh every 0.5, 1, 2 or 5 seconds; keep 60 to 600 samples of history.</li>
-    <li>Follows your Mac's light and dark appearance, and shows temperatures in °C (choose °F, or your Mac's Region setting, in Settings ▸ General).</li>
+    <li>Follows your Mac's light and dark appearance, or stays light or dark if you choose (Settings ▸ General ▸ Appearance), and shows temperatures in °C (choose °F, or your Mac's Region setting, in Settings ▸ General).</li>
   </ul>
 
   <h2 id="faq">FAQ</h2>
