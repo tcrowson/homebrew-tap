@@ -22,10 +22,10 @@
   <p class="lede">A small, quiet system monitor for the Mac. Nothing fancy. Live readings for CPU, GPU, memory, network, temperature and power, in a window you arrange your own way, starting from eight ready-made Layouts, in the menu bar and on the Dock icon. Nothing else: no accounts, no ads, and nothing leaves your Mac. There are far more comprehensive apps available for tracking system stats. I wanted a simpler version so I made my own.</p>
 
   <figure>
-    <img src="img/window.png?v=3" alt="The System Basics Plus window in the Cards layout: a graph card each for CPU, GPU, memory, network, and power and heat, the top processes, disk space, and a small trace for every core">
+    <img src="img/window.png?v=4" alt="The System Basics Plus window in the Cards layout: a graph card each for CPU, GPU, memory, network, and power and heat, the top processes, disk space, and a small trace for every core">
     <figcaption>Cards, the layout the app opens with: a graph for everything at once.</figcaption>
   </figure>
-  <p class="dim">New in 0.4.0: Layouts you can edit and save. Add, remove, resize and restyle tiles in any Layout, pick a color and background per tile, make your own with New Layout, and go back with Undo or Revert to Original. A new Compact Layout of one-line bars; a click on the menu bar item now opens a panel showing a Layout of your choice; an Appearance setting (System, Light or Dark); and Per-core is now called Cores. New in 0.3.1: Bento opens with a new arrangement, with history graphs for CPU, Memory and GPU and a small graph per core; your own arrangement and styles are kept. New in 0.3.0: a Battery reading on Macs with a battery; memory pressure, with a meter, now decides when Memory is flagged; swap in use; disk read and write rates; process lists open sorted by memory. New in 0.2.2: quit a process from any process list, and a note in This Mac when a macOS update is waiting. New in 0.2.1: Cards is back as the layout the app opens with; Bento's tiles can be resized, moved and restyled; temperatures in °C or °F; and ⌘1 to ⌘7 switch layouts.</p>
+  <p class="dim">New in 0.4.1: Compact opens with plain backgrounds. New in 0.4.0: Layouts you can edit and save. Add, remove, resize and restyle tiles in any Layout, pick a color and background per tile, make your own with New Layout, and go back with Undo or Revert to Original. A new Compact Layout of one-line bars; a click on the menu bar item now opens a panel showing a Layout of your choice; an Appearance setting (System, Light or Dark); and Per-core is now called Cores. New in 0.3.1: Bento opens with a new arrangement, with history graphs for CPU, Memory and GPU and a small graph per core; your own arrangement and styles are kept. New in 0.3.0: a Battery reading on Macs with a battery; memory pressure, with a meter, now decides when Memory is flagged; swap in use; disk read and write rates; process lists open sorted by memory. New in 0.2.2: quit a process from any process list, and a note in This Mac when a macOS update is waiting. New in 0.2.1: Cards is back as the layout the app opens with; Bento's tiles can be resized, moved and restyled; temperatures in °C or °F; and ⌘1 to ⌘7 switch layouts.</p>
 
   <h2 id="install">Install</h2>
   <p>Requires macOS 15 (Sequoia) or later.</p>
@@ -59,35 +59,51 @@ brew upgrade --cask system-basics</code></pre>
   <h3>The Layouts</h3>
   <div class="shots layouts">
     <figure>
-      <img src="img/layout-hero.png" alt="Hero &amp; Satellites: a large CPU graph with per-core traces, and tiles for GPU, memory, network, power and disk beside it">
+      <img src="img/layout-hero.png?v=2" alt="Hero &amp; Satellites: a large CPU graph with per-core traces, and tiles for GPU, memory, network, power and disk beside it">
       <figcaption><strong>Hero &amp; Satellites</strong>: one metric large, the others as tiles. Click a tile to bring it into focus.</figcaption>
     </figure>
     <figure>
-      <img src="img/layout-strip.png" alt="Instrument Strip: one row per metric, each with a graph on a shared time axis">
+      <img src="img/layout-strip.png?v=2" alt="Instrument Strip: one row per metric, each with a graph on a shared time axis">
       <figcaption><strong>Instrument Strip</strong>: one row per metric on a shared time axis. Hover any graph and one scrubber reads every row at that moment.</figcaption>
     </figure>
     <figure>
-      <img src="img/layout-numerals.png" alt="Big Numerals: each metric as one large colored number in a grid of tiles">
+      <img src="img/layout-numerals.png?v=2" alt="Big Numerals: each metric as one large colored number in a grid of tiles">
       <figcaption><strong>Big Numerals</strong>: each metric as one large number, readable from across the room.</figcaption>
     </figure>
     <figure>
-      <img src="img/layout-gauges.png" alt="Gauge Cluster: four dials for CPU, GPU, memory and CPU temperature above readouts and core meters">
+      <img src="img/layout-gauges.png?v=2" alt="Gauge Cluster: four dials for CPU, GPU, memory and CPU temperature above readouts and core meters">
       <figcaption><strong>Gauge Cluster</strong>: dials for CPU, GPU, memory and CPU temperature, each with a marker at its recent peak.</figcaption>
     </figure>
     <figure>
-      <img src="img/layout-bento.png?v=3" alt="Bento: tinted tiles of different sizes, with history graphs for CPU, memory and GPU and a small graph per core">
+      <img src="img/layout-bento.png?v=4" alt="Bento: tinted tiles of different sizes, with history graphs for CPU, memory and GPU and a small graph per core">
       <figcaption><strong>Bento</strong>: tinted tiles you make your own. Drag the gaps to resize, drag a tile to swap or dock it, and pick a style per tile from its ··· button.</figcaption>
     </figure>
     <figure>
-      <img src="img/layout-sourceList.png" alt="Source List: a sidebar of metrics with live values beside one metric shown in depth">
+      <img src="img/layout-sourceList.png?v=2" alt="Source List: a sidebar of metrics with live values beside one metric shown in depth">
       <figcaption><strong>Source List</strong>: every metric with its live value in a sidebar, and one shown in depth beside it.</figcaption>
     </figure>
     <figure class="settings">
-      <img src="img/settings-layout.png?v=2" alt="Settings, General tab: a preview card per Layout">
+      <img src="img/layout-compact.png" alt="Compact: one line per metric, each a bar with its value, above the list of top processes">
+      <figcaption><strong>Compact</strong>: one line per metric, for a small window or the menu bar panel.</figcaption>
+    </figure>
+    <figure class="settings">
+      <img src="img/settings-layout.png?v=3" alt="Settings, General tab: a preview card per Layout">
       <figcaption>Settings ▸ General: pick a Layout from its preview.</figcaption>
     </figure>
   </div>
-  <p class="dim">The eighth, <strong>Compact</strong>, shows each metric as a one-line bar and is what the menu bar panel opens with. Most tiles offer several styles (text, a graph, a bar, a ring, a dial): use the ··· button on the tile. The pictures here are from 0.3.1; Per-core is now titled Cores.</p>
+  <p class="dim">The eighth, <strong>Compact</strong>, shows each metric as a one-line bar and is what the menu bar panel opens with. Most tiles offer several styles (text, a graph, a bar, a ring, a dial): use the ··· button on the tile.</p>
+
+  <h3>Make a Layout your own</h3>
+  <div class="shots">
+    <figure>
+      <img src="img/edit-layout.png" alt="Edit Layout: a bar with Add Tile, Backgrounds, Density, Save As, Revert to Original and Done above the tiles, each tile outlined with buttons to move, restyle and remove it">
+      <figcaption><strong>Edit Layout</strong>: add and remove tiles, set their backgrounds, and pick a style and color for each. Save As keeps a copy; Revert to Original undoes it all.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/edit-swap.png" alt="A GPU tile dragged over the CPU tile, which is highlighted with the label Swap with CPU">
+      <figcaption>Drag a tile onto another to swap them, or onto an edge to dock it there. Drag the gaps to resize.</figcaption>
+    </figure>
+  </div>
 
   <h3>The menu bar</h3>
   <figure class="bar">
