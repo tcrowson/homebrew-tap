@@ -29,17 +29,18 @@
 
   <h2 id="install">Install</h2>
   <p>Requires macOS 15 (Sequoia) or later.</p>
-  <pre><code>brew trust --cask tcrowson/tap/system-basics
-brew install --cask tcrowson/tap/system-basics</code></pre>
-  <p class="dim">Homebrew 6 and later asks you to trust a third-party cask before installing it; <code>brew trust tcrowson/tap</code> trusts all of these apps at once.</p>
+  <pre><code>brew trust --cask user-is-human/tap/system-basics
+brew install --cask user-is-human/tap/system-basics</code></pre>
+  <p class="dim">Homebrew 6 and later asks you to trust a third-party cask before installing it; <code>brew trust user-is-human/tap</code> trusts all of these apps at once.</p>
 
   <h3 id="update">Update</h3>
   <pre><code>brew update
 brew upgrade --cask system-basics</code></pre>
   <p class="dim"><code>brew update</code> fetches the list of new versions; without it, Homebrew may not see the latest release yet. Quit and reopen System Basics Plus afterward to run the new version.</p>
+  <p class="dim">Installed before 30 November 2026? The tap moved from <code>tcrowson/tap</code> to <code>user-is-human/tap</code>. Homebrew follows the move by itself, then refuses to load the cask until you trust the new name once: <code>brew trust --cask user-is-human/tap/system-basics</code>.</p>
   <p class="dim">If macOS says "System Basics Plus" was not opened after an update, install it fresh; your settings are kept:</p>
   <pre><code>brew uninstall --cask system-basics
-brew install --cask tcrowson/tap/system-basics</code></pre>
+brew install --cask user-is-human/tap/system-basics</code></pre>
   <p class="dim">If Homebrew then asks you to trust the cask, run the <code>brew trust</code> line under Install first.</p>
 
   <h3 id="uninstall">Uninstall</h3>
@@ -152,7 +153,7 @@ brew install --cask tcrowson/tap/system-basics</code></pre>
 </main>
 
 <footer>
-  <div class="wrap">© Tim Crowson · <a href="https://github.com/tcrowson/homebrew-tap">Homebrew tap on GitHub</a></div>
+  <div class="wrap">© Tim Crowson · <a href="https://github.com/user-is-human/homebrew-tap">Homebrew tap on GitHub</a></div>
 </footer>
 </body>
 </html>

@@ -14,7 +14,7 @@ set -euo pipefail
 
 export DEVELOPER_DIR="${DEVELOPER_DIR:-/Applications/Xcode.app/Contents/Developer}"
 NOTARY_PROFILE="${NOTARY_PROFILE:-notary}"
-TAP_REPO="${TAP_REPO:-tcrowson/homebrew-tap}"
+TAP_REPO="${TAP_REPO:-user-is-human/homebrew-tap}"
 TAP_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 
 PROJECT="" SCHEME="" APP="" CASK="" CHECK_ONLY=0
