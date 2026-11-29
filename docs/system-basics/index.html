@@ -37,6 +37,10 @@ brew install --cask tcrowson/tap/system-basics</code></pre>
   <pre><code>brew update
 brew upgrade --cask system-basics</code></pre>
   <p class="dim"><code>brew update</code> fetches the list of new versions; without it, Homebrew may not see the latest release yet. Quit and reopen System Basics Plus afterward to run the new version.</p>
+  <p class="dim">If macOS says "System Basics Plus" was not opened after an update, install it fresh; your settings are kept:</p>
+  <pre><code>brew uninstall --cask system-basics
+brew install --cask tcrowson/tap/system-basics</code></pre>
+  <p class="dim">If Homebrew then asks you to trust the cask, run the <code>brew trust</code> line under Install first.</p>
 
   <h3 id="uninstall">Uninstall</h3>
   <pre><code>brew uninstall --cask system-basics</code></pre>
