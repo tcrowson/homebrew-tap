@@ -1,6 +1,6 @@
 # user-is-human/homebrew-tap
 
-[Mac apps](https://user-is-human.github.io/homebrew-tap/) by userishuman, Developer ID signed and notarized by Apple.
+[Mac apps](https://user-is-human.github.io/homebrew-tap/) Developer ID signed and notarized by Apple.
 
 | App | What it does | Needs |
 | --- | --- | --- |
