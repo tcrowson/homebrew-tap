@@ -1,6 +1,6 @@
 cask "system-basics" do
-  version "0.4.1"
-  sha256 "9c31d4544829a286c307d261cce36e6ff16a8615d142d7b987c544ad1ffed0b8"
+  version "0.4.2"
+  sha256 "503373f2fa290fa444aa8bd8c41cdc74a15fdc8ee9d635c268e134ec677c2af9"
 
   url "https://github.com/tcrowson/homebrew-tap/releases/download/system-basics-#{version}/system-basics-#{version}.zip"
   name "System Basics Plus"
